@@ -1,41 +1,43 @@
 # Seng YANG
 
-Software engineer in Vientiane, Laos. I build internal systems for companies and keep them
-running: the features, the API connections, who can access what, deployment, and whatever
-breaks in production.
+**Software Engineer | End-to-End Development & Production Operations**
 
-Most of my work is back end and platform work in C#/.NET, Node.js and TypeScript, with Vue
-and Flutter on the front end, and PostgreSQL or MySQL underneath. I write software, deploy it,
-and stay on it while it is in use, so I care more about whether a system survives a year than
-whether it looks clever on day one.
+I'm a software engineer based in Vientiane, Laos. I build web, desktop and mobile applications,
+connect the APIs behind them, and look after the systems once they're in production.
 
-## What I am working on
+I currently work at Professional Global Solutions Group, developing and maintaining systems
+across three businesses. My work includes customer apps, payment integrations and internal
+tools for HR, attendance and finance.
 
-I am going through my older repositories and bringing them up to a standard I would actually
-show someone: one clear structure per project, tests for the parts that are expensive to get
-wrong, and a README that explains the decisions instead of listing the files. The finished
-ones are the four or five at the top of my pinned list.
+## What I work on
+
+- **Applications:** requirements, data models, backend APIs and the interfaces people use every day.
+- **Integrations:** payments, SMS and external services, including error handling and access rules.
+- **Production:** deployment, server maintenance and troubleshooting. That includes tracing failed
+  requests, checking time-zone differences and resolving permission issues.
+
+## Technologies I use
+
+- **Backend:** C#/.NET, PHP/Laravel, Node.js and TypeScript
+- **Web, desktop and mobile:** React, Next.js, Vue, Electron and Flutter
+- **Data and deployment:** PostgreSQL, MySQL, MongoDB, Docker, Linux and Nginx
 
 ## Selected repositories
 
-| Repository | What it is |
+Much of my day-to-day work is in private repositories. These public projects cover payment
+and telecom integrations, database backups and Lao-language utilities.
+
+| Project | What it does |
 | --- | --- |
-| [BCEL-Payment-gateway-Nodejs](https://github.com/Seng555/BCEL-Payment-gateway-Nodejs) | Dynamic QR payment flow against the BCEL OnePay service, with the bank callback streamed to the browser |
-| [Laotel-SMS-gateway-nodejs](https://github.com/Seng555/Laotel-SMS-gateway-nodejs) | SOAP client and CLI for Lao Telecom SMS, top-up and package services |
-| [MongoDB-backup-up-to-S3-NodeJS](https://github.com/Seng555/MongoDB-backup-up-to-S3-NodeJS) | Scheduled dump, compress, upload and retention for MongoDB |
-| [mux--mongo-api](https://github.com/Seng555/mux--mongo-api) | Go service with registration, login and token authentication over MongoDB |
-| [telbiz_ts](https://github.com/Seng555/telbiz_ts) | TypeScript client for the Telbiz SMS and top-up service |
-
-## How I work
-
-- I read the code before changing it, and I keep the behaviour that already works.
-- I write the test first when the rule is the kind a mistake would break quietly: an amount, a
-  token, a permission check.
-- I prefer one boring dependency over three clever ones.
-- If something is unfinished, I say so in the README rather than hiding it.
+| [BCEL OnePay](https://github.com/Seng555/BCEL-Payment-gateway-Nodejs) | Node.js integration for QR payments, with transaction-specific status updates and a local mock mode. |
+| [Lao Telecom client](https://github.com/Seng555/Laotel-SMS-gateway-nodejs) | SOAP client and CLI for SMS, balance checks, top-ups and package services. |
+| [MongoDB backups to S3](https://github.com/Seng555/MongoDB-backup-up-to-S3-NodeJS) | Scheduled database dumps with compression, S3 uploads and retention rules. |
+| [Telbiz TypeScript client](https://github.com/Seng555/telbiz_ts) | SMS and top-up client with input validation and cached access tokens. |
+| [Kip to Lao text](https://github.com/Seng555/kip-to-lao-text) | Next.js app and API that convert kip amounts into Lao words, Lao digits and romanized text. |
 
 ## Contact
 
-- Email: eeyang5@gmail.com
-- Portfolio: https://github.com/Seng555
-- Based in Vientiane, Laos (UTC+7). I work remotely and I am open to teams outside Laos.
+I'm open to remote software engineering roles with teams outside Laos. I prefer written,
+asynchronous collaboration and work from Vientiane (UTC+7).
+
+[Portfolio](https://sengdev.me) · [Email](mailto:eeyang5@gmail.com)
